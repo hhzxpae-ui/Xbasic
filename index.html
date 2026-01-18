@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FiveM Handling Lab — Dashboard</title>
+  <meta name="description" content="ปรับแต่งรถ FiveM / GTA V — ปรับฟีลการขับให้ตรงสไตล์คุณ" />
+  <meta name="theme-color" content="#2B66FF" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Background -->
+  <div class="bg">
+    <div class="bg__glow bg__glow--a"></div>
+    <div class="bg__glow bg__glow--b"></div>
+    <div class="bg__glow bg__glow--c"></div>
+    <div class="bg__noise"></div>
+    <div class="bg__vignette"></div>
+  </div>
+
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sideTop">
+        <div class="logo">
+          <div class="logo__mark" aria-hidden="true"></div>
+          <div class="logo__text">
+            <div class="logo__name">Handling Lab</div>
+            <div class="logo__tag">Premium / Tested</div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="sideNav">
+        <a class="navItem navItem--active" href="#home" data-nav>
+          <span class="navIco" aria-hidden="true">⌂</span>
+          <span class="navTxt">Dashboard</span>
+        </a>
+        <a class="navItem" href="#services" data-nav>
+          <span class="navIco" aria-hidden="true">≋</span>
+          <span class="navTxt">Services</span>
+        </a>
+        <a class="navItem" href="#why" data-nav>
+          <span class="navIco" aria-hidden="true">✓</span>
+          <span class="navTxt">Why Us</span>
+        </a>
+        <a class="navItem" href="#contact" data-nav>
+          <span class="navIco" aria-hidden="true">✦</span>
+          <span class="navTxt">Contact</span>
+        </a>
+      </nav>
+
+      <div class="sideBottom">
+        <div class="miniCard">
+          <div class="miniCard__title">Discord</div>
+          <div class="miniCard__value">พร้อมตอบ / รับงาน</div>
+          <a class="miniCard__btn" href="https://discord.gg/B8yAxMtH5m" target="_blank" rel="noreferrer">
+            เข้า Discord →
+          </a>
+        </div>
+        <div class="sideFooter">© <span id="year"></span> Handling Lab</div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar__left">
+          <div class="hello">
+            <div class="hello__small">Good driving</div>
+            <div class="hello__big">FiveM Handling Lab</div>
+          </div>
+        </div>
+
+        <div class="topbar__mid">
+          <div class="search">
+            <span class="search__ico" aria-hidden="true">⌕</span>
+            <input
+              id="serviceSearch"
+              class="search__input"
+              type="text"
+              placeholder="ค้นหาบริการ เช่น handling, downforce, ไต่ฟุตบาท..."
+              autocomplete="off"
+            />
+            <div class="search__hint">Ctrl / ⌘ + K</div>
+          </div>
+        </div>
+
+        <div class="topbar__right">
+          <button class="iconBtn" id="copyDiscord" type="button" data-copy="https://discord.gg/B8yAxMtH5m" title="คัดลอกลิงก์ Discord">
+            ⧉
+          </button>
+          <a class="iconBtn iconBtn--accent" href="https://discord.gg/B8yAxMtH5m" target="_blank" rel="noreferrer" title="เข้า Discord">
+            ↗
+          </a>
+
+          <div class="profile">
+            <div class="profile__avatar" aria-hidden="true"></div>
+            <div class="profile__meta">
+              <div class="profile__name">Support</div>
+              <div class="profile__sub">Discord ready</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <section id="home" class="grid">
+        <!-- HERO CARD -->
+        <article class="card card--hero">
+          <div class="chip">
+            <span class="chip__dot"></span>
+            <span>ปรับ “ฟีลการขับ” ให้ตรงสไตล์ที่คุณต้องการ</span>
+          </div>
+
+          <h1 class="title">
+            เบื่อไหมกับรถใน FiveM ที่ขับยังไงก็ไม่ใช่?
+          </h1>
+
+          <p class="lead">
+            เข้าโค้งทีไรหลุดทุกที รถไม่เกาะถนน ไต่ขอบฟุตบาทจนเสียอารมณ์<br />
+            ปรับ Handling มากี่รอบ ก็ยังไม่ให้ฟีลที่ “ใช่”
+          </p>
+
+          <div class="divider"></div>
+
+          <div class="heroRow">
+            <div class="heroLeft">
+              <div class="subTitle">การปรับแต่งรถ FiveM และ GTA V</div>
+              <p class="body">
+                ไม่ใช่แค่ปรับตัวเลข แต่ปรับ “ฟีลการขับ” ให้ตรงกับสไตล์ที่คุณต้องการ
+              </p>
+
+              <div class="actions">
+                <a class="btn btn--primary" href="#services">ดูบริการทั้งหมด <span class="btn__arrow">→</span></a>
+                <a class="btn btn--ghost" href="https://discord.gg/B8yAxMtH5m" target="_blank" rel="noreferrer">ปรึกษาทาง Discord</a>
+              </div>
+            </div>
+
+            <div class="heroRight">
+              <div class="statGrid">
+                <div class="stat">
+                  <div class="stat__label">งานละเอียด</div>
+                  <div class="stat__value">จบไว</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__label">ทดสอบจริง</div>
+                  <div class="stat__value">ก่อนส่งมอบ</div>
+                </div>
+                <div class="stat stat--wide">
+                  <div class="stat__label">ผลลัพธ์</div>
+                  <div class="stat__value">ขับสนุก / คุมง่าย / ตอบโจทย์</div>
+                  <div class="bars">
+                    <div class="bar">
+                      <div class="bar__top">
+                        <span>Grip / เกาะถนน</span>
+                        <span class="bar__pct">88%</span>
+                      </div>
+                      <div class="bar__track"><div class="bar__fill" style="width:88%"></div></div>
+                    </div>
+                    <div class="bar">
+                      <div class="bar__top">
+                        <span>Control / ควบคุม</span>
+                        <span class="bar__pct">92%</span>
+                      </div>
+                      <div class="bar__track"><div class="bar__fill" style="width:92%"></div></div>
+                    </div>
+                    <div class="bar">
+                      <div class="bar__top">
+                        <span>Smooth / ไม่ไต่ฟุตบาท</span>
+                        <span class="bar__pct">85%</span>
+                      </div>
+                      <div class="bar__track"><div class="bar__fill" style="width:85%"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROBLEM CARD -->
+        <article class="card card--panel">
+          <div class="cardHead">
+            <div>
+              <div class="cardTitle">ปัญหาที่เจอบ่อย</div>
+              <div class="cardDesc">เจอข้อไหนอยู่? เราจัดให้จบแบบตรงจุด</div>
+            </div>
+            <div class="pill">Real Test</div>
+          </div>
+
+          <ul class="list">
+            <li>รถไม่เกาะถนน / เข้าโค้งหลุด</li>
+            <li>ไต่ขอบฟุตบาท ขับสะดุด</li>
+            <li>โมเดล/ค่ารถไม่บาลานซ์ ทำให้เล่นไม่สนุก</li>
+            <li>ปรับเองหลายรอบ แต่ “ฟีลไม่ใช่”</li>
+          </ul>
+
+          <div class="note">
+            * เราปรับตามสไตล์: หนึบจริงจัง / สมจริง / หรือเน้นขับง่าย
+          </div>
+        </article>
+
+        <!-- QUICK CONTACT -->
+        <article class="card card--panel">
+          <div class="cardHead">
+            <div>
+              <div class="cardTitle">ติดต่อด่วน</div>
+              <div class="cardDesc">ปรึกษาได้เลย ส่งลิงก์/รถ/รายละเอียดมา</div>
+            </div>
+            <div class="pill pill--accent">Discord</div>
+          </div>
+
+          <div class="discordBox">
+            <div class="discordBox__left">
+              <div class="discordLabel">Discord Invite</div>
+              <div class="discordLink" id="discordLink">https://discord.gg/B8yAxMtH5m</div>
+              <div class="discordHint">กดปุ่มเพื่อเข้า หรือคัดลอกไปวางได้ทันที</div>
+            </div>
+            <div class="discordBox__right">
+              <a class="btn btn--primary btn--block" href="https://discord.gg/B8yAxMtH5m" target="_blank" rel="noreferrer">เข้า Discord <span class="btn__arrow">→</span></a>
+              <button class="btn btn--ghost btn--block" id="copyDiscord2" type="button" data-copy="https://discord.gg/B8yAxMtH5m">คัดลอกลิงก์</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" class="section">
+        <div class="sectionHead">
+          <div>
+            <h2 class="sectionTitle">บริการของเรา</h2>
+            <p class="sectionDesc">สไตล์ dashboard แบบในรูป: แถวบริการ + ราคา + ปุ่มติดต่อ</p>
+          </div>
+          <div class="sectionTools">
+            <div class="hint">พิมพ์ค้นหาที่ช่อง Search ด้านบนได้เลย</div>
+          </div>
+        </div>
+
+        <div class="card card--table">
+          <div class="tableHead">
+            <div class="th">Service</div>
+            <div class="th th--mid">Details</div>
+            <div class="th th--right">Price</div>
+          </div>
+
+          <div class="tableBody" id="serviceRows">
+            <div class="row" data-text="โมเดลบัค รถไม่เกาะถนน downforce traction stability">
+              <div class="cell">
+                <div class="svc">
+                  <div class="svc__ico">⬡</div>
+                  <div class="svc__meta">
+                    <div class="svc__name">แก้ปัญหาโมเดลบัค / รถไม่เกาะถนน</div>
+                    <div class="svc__tags">
+                      <span class="tag">Downforce</span>
+                      <span class="tag">Traction</span>
+                      <span class="tag">Stability</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="cell cell--mid">
+                ปรับ Downforce ให้จบตรงจุด
+              </div>
+              <div class="cell cell--right">
+                <span class="price">250 บาท</span>
+              </div>
+            </div>
+
+            <div class="row" data-text="ปรับ handling หนึบ เลี้ยวคม ควบคุมง่าย balance turn-in">
+              <div class="cell">
+                <div class="svc">
+                  <div class="svc__ico">◈</div>
+                  <div class="svc__meta">
+                    <div class="svc__name">ปรับ Handling ให้หนึบ เลี้ยวคม ควบคุมง่าย</div>
+                    <div class="svc__tags">
+                      <span class="tag">Handling</span>
+                      <span class="tag">Turn-in</span>
+                      <span class="tag">Balance</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="cell cell--mid">
+                เริ่มต้นคันละ 50 บาท (ตามความละเอียด/ความยาก)
+              </div>
+              <div class="cell cell--right">
+                <span class="price price--soft">เริ่ม 50 บาท</span>
+              </div>
+            </div>
+
+            <div class="row" data-text="ไต่ขอบฟุตบาท ขับลื่น ไม่สะดุด kerb collision smooth">
+              <div class="cell">
+                <div class="svc">
+                  <div class="svc__ico">◎</div>
+                  <div class="svc__meta">
+                    <div class="svc__name">แก้ปัญหาไต่ขอบฟุตบาท ขับลื่น ไม่สะดุด</div>
+                    <div class="svc__tags">
+                      <span class="tag">Kerb</span>
+                      <span class="tag">Collision</span>
+                      <span class="tag">Smooth</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="cell cell--mid">
+                ปรับให้ขับลื่นขึ้น ลดอาการสะดุดเวลาไต่ขอบ
+              </div>
+              <div class="cell cell--right">
+                <span class="price">79 บาท/คัน</span>
+              </div>
+            </div>
+
+            <div class="row" data-text="ติดตั้งไฟไซเรน siren realism setup">
+              <div class="cell">
+                <div class="svc">
+                  <div class="svc__ico">✦</div>
+                  <div class="svc__meta">
+                    <div class="svc__name">ติดตั้งไฟไซเรน เพิ่มความสมจริงและความเท่</div>
+                    <div class="svc__tags">
+                      <span class="tag">Siren</span>
+                      <span class="tag">Realism</span>
+                      <span class="tag">Setup</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="cell cell--mid">
+                ติดตั้ง/ปรับให้เหมาะกับรถและแนวเซิร์ฟเวอร์
+              </div>
+              <div class="cell cell--right">
+                <span class="price">200 บาท</span>
+              </div>
+            </div>
+
+            <div class="row row--wide" data-text="เจ้าของเซิร์ฟเวอร์ tier รถทั้งระบบ server balance full setup">
+              <div class="cell">
+                <div class="svc">
+                  <div class="svc__ico">⬣</div>
+                  <div class="svc__meta">
+                    <div class="svc__name">สำหรับเจ้าของเซิร์ฟเวอร์: จัด Tier รถทั้งระบบ</div>
+                    <div class="svc__tags">
+                      <span class="tag">Server Balance</span>
+                      <span class="tag">Tier System</span>
+                      <span class="tag">Full Setup</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="cell cell--mid">
+                งานละเอียด จบไว ทดสอบจริงก่อนส่งมอบ (บาลานซ์ทั้งระบบ)
+              </div>
+              <div class="cell cell--right">
+                <span class="price price--accent">1,200 บาท</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tableFoot">
+            <div class="muted">
+              งานละเอียด จบไว ทดสอบจริงก่อนส่งมอบ — ผลลัพธ์คือรถที่ขับสนุกขึ้น คุมง่ายขึ้น และตอบโจทย์การเล่นมากขึ้นอย่างชัดเจน
+            </div>
+            <div class="footActions">
+              <a class="btn btn--ghost" href="#contact">ไปหน้าติดต่อ</a>
+              <a class="btn btn--primary" href="https://discord.gg/B8yAxMtH5m" target="_blank" rel="noreferrer">ปรึกษาทาง Discord <span class="btn__arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY -->
+      <section id="why" class="section">
+        <div class="sectionHead">
+          <div>
+            <h2 class="sectionTitle">ทำไมต้องเรา</h2>
+            <p class="sectionDesc">ไม่ใช่แค่ปรับเลข แต่ปรับ “ฟีล” ให้ใช่ + ทดสอบจริง</p>
+          </div>
+        </div>
+
+        <div class="whyGrid">
+          <article class="card feature">
+            <div class="feature__ico">✓</div>
+            <div class="feature__title">งานละเอียด</div>
+            <div class="feature__desc">เก็บทุกจุดที่ทำให้ขับไม่สนุก ไม่ปล่อยบัคไปต่อ</div>
+          </article>
+          <article class="card feature">
+            <div class="feature__ico">↻</div>
+            <div class="feature__title">จบไว</div>
+            <div class="feature__desc">คุยชัด ๆ ตั้งแต่ต้น ลดแก้ซ้ำ ส่งงานไวขึ้น</div>
+          </article>
+          <article class="card feature">
+            <div class="feature__ico">◎</div>
+            <div class="feature__title">ทดสอบจริงก่อนส่ง</div>
+            <div class="feature__desc">ได้งานที่ “ใช้งานได้จริง” ไม่ใช่แค่ตัวเลขสวย</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section section--last">
+        <div class="sectionHead">
+          <div>
+            <h2 class="sectionTitle">ติดต่อเรา</h2>
+            <p class="sectionDesc">Discord: https://discord.gg/B8yAxMtH5m</p>
+          </div>
+        </div>
+
+        <div class="card card--contact">
+          <div class="contactLeft">
+            <div class="contactBig">พร้อมช่วยให้รถคุณ “ฟีลใช่”</div>
+            <div class="contactMuted">
+              ส่งรายละเอียดรถ / ไฟล์ / ปัญหาที่เจอมาได้เลย — เราจะบอกแนวทางและราคาให้ชัดเจน
+            </div>
+            <div class="contactPills">
+              <span class="pill pill--accent">Handling</span>
+              <span class="pill">Downforce</span>
+              <span class="pill">Kerb Fix</span>
+              <span class="pill">Tier System</span>
+            </div>
+          </div>
+
+          <div class="contactRight">
+            <a class="btn btn--primary btn--block" href="https://discord.gg/B8yAxMtH5m" target="_blank" rel="noreferrer">
+              เข้า Discord <span class="btn__arrow">→</span>
+            </a>
+            <button class="btn btn--ghost btn--block" id="copyDiscord3" type="button" data-copy="https://discord.gg/B8yAxMtH5m">
+              คัดลอกลิงก์
+            </button>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <div class="footerLine"></div>
+          <div class="footerInner">
+            <div class="muted">งานละเอียด จบไว ทดสอบจริงก่อนส่งมอบ</div>
+            <div class="muted">Dashboard UI • Glass • Deep Blue</div>
+          </div>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true">
+    <div class="toast__ico">✓</div>
+    <div class="toast__txt" id="toastText">คัดลอกแล้ว</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
